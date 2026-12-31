@@ -1,0 +1,45 @@
+name: Bug Report / 问题反馈
+description: Report a bug in TingYu (听屿)
+labels: [ "bug" ]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for taking the time to report an issue! / 感谢反馈问题，请尽量补充以下信息以便排查。
+  - type: textarea
+    attributes:
+      label: Overview / 问题描述
+      description: Describe what happened and what you expected. / 请描述实际现象与预期表现。
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: How to reproduce / 复现步骤
+      description: |
+        Step-by-step instructions, for example:
+        1. Open TingYu
+        2. Start playback
+        3. Observe the issue
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: App Version / 应用版本
+      description: e.g. v2.0.0
+    validations:
+      required: true
+  - type: input
+    id: androidversion
+    attributes:
+      label: Android Version / 系统版本
+      description: e.g. Android 15 / HyperOS 2
+    validations:
+      required: true
+  - type: input
+    id: device
+    attributes:
+      label: Device Model / 设备型号
+      description: e.g. Xiaomi 15 / Pixel 9
+    validations:
+      required: true

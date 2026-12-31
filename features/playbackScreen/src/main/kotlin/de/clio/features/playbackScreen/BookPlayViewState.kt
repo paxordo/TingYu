@@ -1,0 +1,125 @@
+package de.clio.features.playbackScreen
+
+import androidx.compose.runtime.Immutable
+import de.clio.core.data.DayPlaybackSkin
+import de.clio.core.data.NightPlaybackSkin
+import de.clio.core.data.PlaybackBackgroundStyle
+import de.clio.core.data.PlayerButtonVisibility
+import de.clio.core.playback.misc.Decibel
+import de.clio.features.sleepTimer.SleepTimerViewState
+import kotlin.time.Duration
+
+@Immutable
+data class BookPlayViewState(
+  val chapterName: String?,
+  val showPreviousNextButtons: Boolean,
+  val hasChapters: Boolean = showPreviousNextButtons,
+  val title: String,
+  val sleepTimerState: SleepTimerViewState,
+  val playedTime: Duration,
+  val duration: Duration,
+  val totalPlayedTime: Duration,
+  val totalDuration: Duration,
+  val playing: Boolean,
+  val isLocked: Boolean,
+  val backgroundStyle: PlaybackBackgroundStyle,
+  val dayPlaybackSkin: DayPlaybackSkin = DayPlaybackSkin.WarmPaper,
+  val nightPlaybackSkin: NightPlaybackSkin = NightPlaybackSkin.DeepFogBlue,
+  val playbackCoverMist: Boolean = false,
+  val effectiveSpeed: Float = 1.0f,
+  val useGlobalSpeed: Boolean = true,
+  val skipIntroSeconds: Int = 0,
+  val skipOutroSeconds: Int = 0,
+  val chapterBookmarkFractions: List<Float> = emptyList(),
+  val bookmarkCount: Int = 0,
+  val cover: String?,
+  val skipSilence: Boolean,
+  val gainDb: Float = 0f,
+  val equalizerBands: List<Int> = de.clio.core.data.EqualizerSetting.Flat.bands,
+  val author: String? = null,
+  val narrator: String? = null,
+  val category: String? = null,
+  val chapterCount: Int = 0,
+  val rewindTimeInSeconds: Int = 20,
+  val fastForwardTimeInSeconds: Int = 30,
+  val playerButtonVisibility: PlayerButtonVisibility = PlayerButtonVisibility(),
+  val queueCount: Int = 0,
+  val chapters: List<BookPlayChapter> = emptyList(),
+) {
+
+  val hasSkipIntroOrOutro: Boolean
+    get() = skipIntroSeconds > 0 || skipOutroSeconds > 0
+
+  @Immutable
+  data class BookPlayChapter(
+    val number: Int,
+    val name: String,
+    val active: Boolean,
+    val time: String,
+  )
+
+  sealed interface SleepTimerViewState {
+    data object Disabled : SleepTimerViewState
+
+    sealed interface Enabled : SleepTimerViewState {
+      data object WithEndOfChapter : Enabled
+      data class WithChapters(val leftChapters: Int) : Enabled
+
+      @JvmInline
+      value class WithDuration(val leftDuration: Duration) : Enabled
+    }
+  }
+
+  init {
+    require(duration > Duration.ZERO) {
+      "Duration must be positive in $this"
+    }
+  }
+}
+
+internal sealed interface BookPlayDialogViewState {
+  data class SpeedDialog(
+    val speed: Float,
+    val useGlobalSpeed: Boolean = false,
+    val globalSpeed: Float = 1.0f,
+  ) : BookPlayDialogViewState {
+    val maxSpeed: Float get() = 3.0f
+  }
+
+  data class SkipIntroOutroDialog(
+    val introSeconds: Int,
+    val outroSeconds: Int,
+  ) : BookPlayDialogViewState
+
+  data class VolumeGainDialog(
+    val gain: Decibel,
+    val valueFormatted: String,
+    val maxGain: Decibel,
+  ) : BookPlayDialogViewState
+
+  data class SelectChapterDialog(val items: List<ItemViewState>) : BookPlayDialogViewState {
+
+    data class ItemViewState(
+      val number: Int,
+      val name: String,
+      val active: Boolean,
+      val time: String,
+    )
+  }
+
+  @JvmInline
+  value class SleepTimer(val viewState: SleepTimerViewState) : BookPlayDialogViewState
+
+  data class EqualizerDialog(val bands: List<Int>) : BookPlayDialogViewState
+
+  data object MoreActionsSheet : BookPlayDialogViewState
+
+  data object AudioTuningSheet : BookPlayDialogViewState
+
+  data object BookInfoSheet : BookPlayDialogViewState
+
+  data class QueueSheet(
+    val currentBook: de.clio.core.data.Book?,
+    val queueItems: List<de.clio.core.data.Book>,
+  ) : BookPlayDialogViewState
+}

@@ -1,0 +1,769 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools" tools:ignore="MissingTranslation" tools:locale="en">
+    <!-- Bottom-sheet action for moving a book to the completed category. -->
+    <string name="book.category.action.mark_completed">Mark as Completed</string>
+    <!-- Bottom-sheet action for moving a book to the current category. -->
+    <string name="book.category.action.mark_current">Mark as Current</string>
+    <!-- Bottom-sheet action for moving a book to the not-started category. -->
+    <string name="book.category.action.mark_not_started">Mark as Not Started Yet</string>
+    <!-- Bottom-sheet action title for deleting a book. -->
+    <string name="book.delete.bottom_sheet.title">Delete Book</string>
+    <!-- Checkbox label confirming that book files should be deleted. -->
+    <string name="book.delete.dialog.confirm_files">Delete my files</string>
+    <!-- Warning message in the delete-book confirmation dialog. -->
+    <string name="book.delete.dialog.message">This will delete the files on your device.</string>
+    <!-- Title for the delete-book confirmation dialog. -->
+    <string name="book.delete.dialog.title">Delete Book</string>
+    <!-- Title showing count of selected books in multi-select mode. -->
+    <string name="selection.title">%1$d selected</string>
+    <!-- Title showing that all books are selected in multi-select mode. -->
+    <string name="selection.title_all">All selected</string>
+    <!-- Action to select all items. -->
+    <string name="selection.action.select_all">Select all</string>
+    <!-- Action to deselect all items. -->
+    <string name="selection.action.deselect_all">Deselect all</string>
+    <!-- Grid columns settings and options. -->
+    <string name="grid.columns.title">Grid columns</string>
+    <string name="grid.columns.one">1 book</string>
+    <string name="grid.columns.two">2 books</string>
+    <string name="grid.columns.three">3 books</string>
+    <!-- Sorting options for audiobooks overview -->
+    <string name="book.sort.title">Sort</string>
+    <string name="book.sort.by_last_played">Last played</string>
+    <string name="book.sort.by_added_at">Recently added</string>
+    <string name="book.sort.by_name_asc">Title (A–Z)</string>
+    <string name="book.sort.by_name_desc">Title (Z–A)</string>
+    <string name="book.sort.by_author">Author (A–Z)</string>
+    <string name="book.sort.by_duration_asc">Shortest duration</string>
+    <string name="book.sort.by_duration_desc">Longest duration</string>
+    <string name="book.sort.group_by_status">Group by status</string>
+    <!-- Title for bulk deleting multiple books. -->
+    <string name="book.bulk_delete.dialog.title">Delete books</string>
+    <!-- Warning message for bulk deleting multiple books. -->
+    <string name="book.bulk_delete.dialog.message">Do you really want to delete the %1$d selected books? This will delete the files on your device.</string>
+    <!-- Bottom-sheet item for choosing a cover from local files. -->
+    <string name="book.edit.cover.file">Cover from the file system</string>
+    <!-- Bottom-sheet item for choosing a cover from an internet search. -->
+    <string name="book.edit.cover.internet">Cover from the Internet</string>
+    <!-- Label for the editable book-name field and bottom-sheet item. -->
+    <string name="book.edit.name.label">Name</string>
+    <!-- Title for the dialog that edits a book title. -->
+    <string name="book.edit.title">Edit book</string>
+    <!-- Snackbar message shown after creating a bookmark. -->
+    <string name="bookmark.added.snackbar">Bookmark added</string>
+    <!-- Relative timestamp for a bookmark created moments ago. -->
+    <string name="bookmark.created.just_now">Just now</string>
+    <!-- Label for a bookmark-name text field. -->
+    <string name="bookmark.edit.name.label">Bookmark name</string>
+    <!-- Title for the dialog that edits a bookmark. -->
+    <string name="bookmark.edit.title">Edit bookmark</string>
+    <!-- Title for bookmark screens and bookmark actions. -->
+    <string name="bookmark.title">Bookmark</string>
+    <!-- Generic add action and content description. -->
+    <string name="common.action.add">Add</string>
+    <!-- Generic content description for closing the current screen or dialog. -->
+    <string name="common.action.close">Close</string>
+    <!-- Generic delete action and content description. -->
+    <string name="common.action.delete">Delete</string>
+    <!-- Generic edit action in popup menus. -->
+    <string name="common.action.edit">Edit</string>
+    <!-- Content description for an overflow menu button. -->
+    <string name="common.action.more">More</string>
+    <!-- Generic remove action in menus. -->
+    <string name="common.action.remove">Remove</string>
+    <!-- Generic action for dismissing a dialog without applying changes. -->
+    <string name="common.dialog.cancel">Cancel</string>
+    <!-- Generic confirmation action in dialogs that apply a value. -->
+    <string name="common.dialog.confirm">Set</string>
+    <!-- Generic action for acknowledging a dialog message. -->
+    <string name="common.dialog.ok">OK</string>
+    <!-- Generic error message shown when cover search or loading fails. -->
+    <string name="common.error.generic.message">Something went wrong 😢</string>
+    <!-- Retry action shown after a generic error. -->
+    <string name="common.error.generic.retry">Retry</string>
+    <!-- Content description for a cover preview that can be selected. -->
+    <string name="cover.content_description.selectable">Shows cover to choose</string>
+    <!-- Content description for an icon indicating the author in cover search results. -->
+    <string name="cover.search.author.content_description">Author</string>
+    <!-- Search query template for cover lookup when title and author are known. -->
+    <string name="cover.search.query.with_author">%1$s by %2$s audiobook cover</string>
+    <!-- Search query template for cover lookup when only the book title is known. -->
+    <string name="cover.search.query.without_author">%s audiobook cover</string>
+    <!-- Content description for an icon indicating a recent cover-search query. -->
+    <string name="cover.search.recent.content_description">Recent query</string>
+    <!-- Generic title for artwork shown for a book or cover editor. -->
+    <string name="cover.title">Cover</string>
+    <!-- Pluralized duration text for sleep timer minutes. -->
+    <plurals name="duration.minutes">
+        <item quantity="one">%d minute</item>
+        <item quantity="other">%d minutes</item>
+    </plurals>
+    <!-- Pluralized duration text for settings that use seconds. -->
+    <plurals name="duration.seconds">
+        <item quantity="one">%d second</item>
+        <item quantity="other">%d seconds</item>
+    </plurals>
+    <!-- Title for the folder picker during normal app use. -->
+    <string name="folder.add.title.default">Add your Audiobook(s)</string>
+    <!-- Title for the folder picker when adding the first audiobook during onboarding. -->
+    <string name="folder.add.title.onboarding">Add Your First Audiobook</string>
+    <!-- Button label for adding a single audio file as a book. -->
+    <string name="folder.add.type.file">File</string>
+    <!-- Button label for adding a folder of audiobooks. -->
+    <string name="folder.add.type.folder">Folder</string>
+    <!-- Subtitle asking whether the user wants to add a file or folder. -->
+    <string name="folder.add.type.subtitle">Would you like to add a single file as a book or a folder?</string>
+    <!-- Title for folder mode where subfolders are authors and nested folders are books. -->
+    <string name="folder.mode.author.title">Author-Book Mode: Subfolders are authors, sub-subfolders are books.</string>
+    <!-- Title for folder mode where top-level subfolders are books. -->
+    <string name="folder.mode.root.title">Top-Level Book Mode: Subfolders are books</string>
+    <!-- Title for folder mode where the selected folder is one book. -->
+    <string name="folder.mode.single.title">Single Book Mode: One folder equals one book.</string>
+    <!-- Empty-state message when no books are detected from selected files. -->
+    <string name="folder.type.book_example.empty">Tingyu could not detect any books. Are there any audio files?</string>
+    <!-- Header above the preview of books detected from a folder structure. -->
+    <string name="folder.type.book_example.header">This would lead to the following books being detected</string>
+    <!-- Pluralized file count shown in folder structure previews. -->
+    <plurals name="folder.type.file_count">
+        <item quantity="one">%d audio file</item>
+        <item quantity="other">%d audio files</item>
+    </plurals>
+    <!-- Title for choosing how audiobook files are structured. -->
+    <string name="folder.type.title">How are your files structured?</string>
+    <!-- Badge text shown on newly added audiobooks that have not been started yet. -->
+    <string name="book.badge.new">NEW</string>
+    <!-- Library category header for overview of books. -->
+    <string name="library.category.overview.title">Overview</string>
+    <string name="library.category.all.title">All</string>
+    <!-- Library category header for completed books. -->
+    <string name="library.category.completed.title">Completed</string>
+    <!-- Library category header for books currently being listened to. -->
+    <string name="library.category.current.title">Current</string>
+    <!-- Library category header for books not started yet. -->
+    <string name="library.category.not_started.title">Not started Yet</string>
+    <!-- Library empty-state prompt shown before the first audiobook is added. -->
+    <string name="library.empty.add_first_book">Let\'s add your audiobook folder so you can start listening!</string>
+    <!-- Title for screens and rows that manage audiobook folders. -->
+    <string name="library.folders.title">Audiobook folders</string>
+    <!-- Title for the one-time dialog shown from the old audiobook folders shortcut. -->
+    <string name="library.folders.moved.dialog.title">Audiobook folders moved</string>
+    <!-- Body for the one-time dialog shown from the old audiobook folders shortcut. -->
+    <string name="library.folders.moved.dialog.message">You can now manage audiobook folders in Preferences.</string>
+    <!-- Hint text for searching books in the library. -->
+    <string name="library.search.hint">What are you looking for?</string>
+    <!-- Message shown in library overview when search query yields no books. -->
+    <string name="search.no_results">No audiobooks found for \"%s\"</string>
+    <!-- Button label for granting the storage permission workaround. -->
+    <string name="library.storage_permission_bug.action">Grant permission</string>
+    <!-- Message explaining why a storage permission workaround is needed. -->
+    <string name="library.storage_permission_bug.message">For certain devices, a system app is missing the necessary permission to access the external storage. This access is essential for Tingyu to read your audiobooks.</string>
+    <!-- Title for the card explaining a required storage permission workaround. -->
+    <string name="library.storage_permission_bug.title">Permission required</string>
+    <!-- Media browser title for recently played audiobooks. -->
+    <string name="media_session.library.recent">Recent</string>
+    <!-- Media browser root title for all audiobooks. -->
+    <string name="media_session.library.root">All audiobooks</string>
+    <!-- Button label for advancing to the next onboarding step. -->
+    <string name="onboarding.action.next">Next</string>
+    <!-- Button label for continuing with analytics disabled. -->
+    <string name="onboarding.analytics_consent.action.disable">Continue without analytics</string>
+    <!-- Button label for continuing with analytics enabled. -->
+    <string name="onboarding.analytics_consent.action.enable">Continue with analytics</string>
+    <!-- Link label for opening the privacy policy from analytics consent. -->
+    <string name="onboarding.analytics_consent.action.privacy_policy">Privacy Policy</string>
+    <!-- Description for analytics consent during onboarding. -->
+    <string name="onboarding.analytics_consent.description">Allow us to collect anonymous usage data to help improve the app. You can change this later in settings.</string>
+    <!-- Title for analytics consent during onboarding. -->
+    <string name="onboarding.analytics_consent.title">Help improve Tingyu</string>
+    <!-- Button label for leaving onboarding and starting playback. -->
+    <string name="onboarding.completion.action.start_listening">Start Listening</string>
+    <!-- Subtitle on the onboarding completion screen. -->
+    <string name="onboarding.completion.subtitle">Your first audiobook is ready to play. Enjoy your journey with Tingyu!</string>
+    <!-- Title on the onboarding completion screen. -->
+    <string name="onboarding.completion.title">You\'re All Set!</string>
+    <!-- Subtitle explaining file and folder choices in onboarding. -->
+    <string name="onboarding.explanation.subtitle">With Tingyu, you can add books as individual files or organize them in folders. You choose!</string>
+    <!-- Title on the onboarding explanation screen. -->
+    <string name="onboarding.explanation.title">Your Library, Your Way</string>
+    <!-- Title on the onboarding permissions and features screen. -->
+    <string name="onboarding.battery_optimization.title">Permissions &amp; Features</string>
+    <!-- Subtitle explaining battery optimization in onboarding. -->
+    <string name="onboarding.battery_optimization.subtitle">To ensure your audiobooks keep playing smoothly without interruptions when your screen is off or in the background, please allow unrestricted background activity.</string>
+    <!-- Action button to request ignoring battery optimization. -->
+    <string name="onboarding.battery_optimization.action.grant">Allow Background Playback</string>
+    <!-- Status text when battery optimization is already unrestricted. -->
+    <string name="onboarding.battery_optimization.status.already_unrestricted">Unrestricted background playback enabled</string>
+    <!-- Button label to skip battery optimization. -->
+    <string name="onboarding.battery_optimization.action.skip">Later</string>
+    <!-- Title for online cover search option. -->
+    <string name="onboarding.online_cover.title">Online Cover Search</string>
+    <!-- Subtitle for online cover search option. -->
+    <string name="onboarding.online_cover.subtitle">Search and download missing book covers via OpenLibrary. Requires an internet connection.</string>
+    <!-- Subtitle on the onboarding welcome screen. -->
+    <string name="onboarding.welcome.subtitle">Your personal pocket audiobook player. Let\'s get you set up.</string>
+    <!-- Title on the onboarding welcome screen. -->
+    <string name="onboarding.welcome.title">Welcome to Tingyu!</string>
+    <!-- Label for the playback action that skips forward. -->
+    <string name="playback.action.fast_forward">Fast forward</string>
+    <!-- Content description for a playback button that pauses audio. -->
+    <string name="playback.action.pause">Pause</string>
+    <!-- Content description for a playback button that starts audio. -->
+    <string name="playback.action.play">Play</string>
+    <!-- Content description for a playback button that locks UI interactions. -->
+    <string name="playback.action.lock">Lock playback</string>
+    <!-- Content description for a playback button that unlocks UI interactions. -->
+    <string name="playback.action.unlock">Unlock playback</string>
+    <!-- Content description for a control that toggles playback between play and pause. -->
+    <string name="playback.action.play_pause">Play / Pause</string>
+    <!-- Label for the playback action that skips backward. -->
+    <string name="playback.action.rewind">Rewind</string>
+    <!-- Action label for opening battery optimization settings. -->
+    <string name="playback.battery_optimization.action">Update</string>
+    <!-- Snackbar or prompt text explaining playback issues caused by power restrictions. -->
+    <string name="playback.battery_optimization.rationale">Due to your Power restrictions, playback interruptions might happen.</string>
+    <!-- Content description prefix for the currently playing chapter. -->
+    <string name="playback.chapter.current.content_description">Current chapter</string>
+    <!-- Content description for moving to the next chapter or track. -->
+    <string name="playback.chapter.next">Next track</string>
+    <!-- Content description for moving to the previous chapter or track. -->
+    <string name="playback.chapter.previous">Previous track</string>
+    <!-- Menu label for toggling silence skipping during playback. -->
+    <string name="playback.option.skip_silence">Skip Silence</string>
+    <!-- Menu and dialog title for changing volume gain. -->
+    <string name="playback.option.volume_boost">Volume boost</string>
+    <!-- Label for remaining playback time. -->
+    <string name="playback.time.remaining">Remaining</string>
+    <!-- Title for the playback background style setting. -->
+    <string name="settings.playback.background_style.title">Background style</string>
+    <!-- Label for the Solid background style. -->
+    <string name="settings.playback.background_style.solid">Solid</string>
+    <!-- Label for the Blurred Cover background style. -->
+    <string name="settings.playback.background_style.blurred_cover">Blurred Cover</string>
+    <!-- Label for the Dimmed Cover background style. -->
+    <string name="settings.playback.background_style.dimmed_cover">Dimmed Cover</string>
+    <!-- Label for the Dynamic Gradient background style. -->
+    <string name="settings.playback.background_style.dynamic_gradient">Dynamic Gradient</string>
+    <!-- Label for the Ambient Colors background style. -->
+    <string name="settings.playback.background_style.ambient_colors">Ambient Colors</string>
+    <!-- Label for the AMOLED Black background style. -->
+    <string name="settings.playback.background_style.amoled_black">AMOLED Black</string>
+    <!-- Label for the Glassmorphism background style. -->
+    <string name="settings.playback.background_style.glassmorphism">Glassmorphism</string>
+    <!-- Title and content description for playback-speed controls. -->
+    <string name="playback.speed.title">Playback speed</string>
+    <!-- Negative button for cancelling feedback. -->
+    <string name="review.feedback.action.cancel" tools:ignore="UnusedResources">Cancel</string>
+    <!-- Positive button for sending feedback. -->
+    <string name="review.feedback.action.send" tools:ignore="UnusedResources">Send Feedback</string>
+    <!-- Message for the dialog asking unhappy users for feedback. -->
+    <string name="review.feedback.message" tools:ignore="UnusedResources">Could you tell us what went wrong? We appreciate your feedback and it helps us to improve your experience.</string>
+    <!-- Title for the dialog asking unhappy users for feedback. -->
+    <string name="review.feedback.title" tools:ignore="UnusedResources">We\'re sorry to hear that!</string>
+    <!-- Negative button for dismissing the rating request. -->
+    <string name="review.request.action.dismiss" tools:ignore="UnusedResources">No, Thanks</string>
+    <!-- Positive button for opening the rating flow. -->
+    <string name="review.request.action.rate" tools:ignore="UnusedResources">Rate Now</string>
+    <!-- Message for the dialog asking happy users to rate the app. -->
+    <string name="review.request.message" tools:ignore="UnusedResources">Your feedback matters to us! If you have a moment, rate us and share your experience. It helps us to make improvements and offer a better listening experience.</string>
+    <!-- Title for the dialog asking happy users to rate the app. -->
+    <string name="review.request.title" tools:ignore="UnusedResources">Enjoying Tingyu?</string>
+    <!-- Settings about row showing the app version. -->
+    <string name="settings.about.app_version.title">App version</string>
+    <!-- Title and content description for opening settings. -->
+    <string name="settings.action.open">Preferences</string>
+    <!-- Settings row description for analytics consent. -->
+    <string name="settings.analytics_consent.description">Allow anonymous usage data collection to help improve the app</string>
+    <!-- Settings row title for analytics consent. -->
+    <string name="settings.analytics_consent.title">Analytics</string>
+    <!-- Title for the dark theme setting. -->
+    <!-- Settings title for automatically opening the last book on startup. -->
+    <string name="settings.playback.open_last_book_on_startup.title">Open last book on startup</string>
+    <!-- Settings summary for automatically opening the last book on startup. -->
+    <string name="settings.playback.open_last_book_on_startup.summary">Skip the overview and go directly to the playback screen</string>
+    <!-- Settings title for online cover search. -->
+    <string name="settings.online_cover.title">Online cover search</string>
+    <!-- Settings summary for online cover search. -->
+    <string name="settings.online_cover.summary">Search and download missing book covers via OpenLibrary</string>
+    <!-- Settings title for back button behavior in playback screen. -->
+    <string name="settings.playback.back_button_behavior.title">Back button behavior</string>
+    <!-- Option for back button behavior: return to library overview. -->
+    <string name="settings.playback.back_button_behavior.book_overview">Go to book overview</string>
+    <!-- Option for back button behavior: minimize app immediately. -->
+    <string name="settings.playback.back_button_behavior.minimize_app">Minimize app</string>
+    <!-- Settings title for behavior when audiobook ends. -->
+    <string name="settings.playback.end_of_book_behavior.title">When audiobook ends</string>
+    <!-- Option for end of book behavior: do nothing. -->
+    <string name="settings.playback.end_of_book_behavior.do_nothing">Do nothing</string>
+    <!-- Option for end of book behavior: open book overview. -->
+    <string name="settings.playback.end_of_book_behavior.book_overview">Open book overview</string>
+    <!-- Option for end of book behavior: continue with the next queued audiobook. -->
+    <string name="settings.playback.end_of_book_behavior.continue_queue">Continue queue</string>
+    <!-- Settings title for completion threshold before audiobook ends. -->
+    <string name="settings.playback.completion_threshold.title">Mark as completed before end</string>
+    <!-- Settings title and summary for hiding active book in overview list. -->
+    <string name="settings.library.hide_active_book_in_overview.title">Hide active book from library</string>
+    <string name="settings.library.hide_active_book_in_overview.summary">Hide the currently playing book from the list below when pinned at the top</string>
+    <string name="settings.library.remember_selected_category.title">Remember selected category</string>
+    <string name="settings.library.remember_selected_category.summary">Start with the last selected status category instead of showing all books</string>
+    <string name="queue_title">Queue</string>
+    <string name="queue_action_add_to_queue">Add to queue</string>
+    <string name="queue_added_snackbar_one">1 audiobook added to queue</string>
+    <string name="queue_added_snackbar_many">%1$d audiobooks added to queue</string>
+    <string name="queue_empty">Queue is empty</string>
+    <string name="queue_empty_hint">Long press audiobooks in the overview to add them to the queue</string>
+    <string name="queue_now_playing">Now playing</string>
+    <string name="queue_next">Up next</string>
+    <string name="queue_action_clear">Clear queue</string>
+    <!-- Label for using system dynamic colors as the app design. -->
+    <string name="settings.appearance.theme.dynamic">Material You</string>
+    <!-- Label for selecting a custom theme color. -->
+    <string name="settings.appearance.theme.custom">Custom</string>
+    <!-- Dialog title for custom dark background color input. -->
+    <string name="settings.appearance.theme.custom_hex_title">Custom dark background</string>
+    <!-- Label for button that resets custom color to default. -->
+    <string name="settings.appearance.theme.custom_color_reset">Reset color</string>
+    <!-- Hint for custom hex color input. -->
+    <string name="settings.appearance.theme.custom_hex_hint">Hex color (e.g. #0F141C)</string>
+    <!-- Label for app standard dark theme. -->
+    <string name="settings.appearance.theme.dark">Night Gray</string>
+    <!-- Label for pure black amoled theme. -->
+    <string name="settings.appearance.theme.amoled">OLED Black</string>
+    <!-- Label for Catppuccin Mocha theme. -->
+    <string name="settings.appearance.theme.catppuccin_mocha">Mocha</string>
+    <!-- Label for Dark gray theme. -->
+    <string name="settings.appearance.theme.dark_gray">Anthracite</string>
+    <!-- Label for Dark pink theme. -->
+    <string name="settings.appearance.theme.dark_pink">Plum</string>
+    <!-- Label for Dark blue theme. -->
+    <string name="settings.appearance.theme.dark_blue">Midnight Blue</string>
+    <!-- Label for Dark green theme. -->
+    <string name="settings.appearance.theme.dark_green">Pine Green</string>
+    <!-- Label for Dark yellow theme. -->
+    <string name="settings.appearance.theme.dark_yellow">Amber</string>
+    <!-- Label for Dark orange theme. -->
+    <string name="settings.appearance.theme.dark_orange">Terracotta</string>
+    <!-- Label for Dark red theme. -->
+    <string name="settings.appearance.theme.dark_red">Bordeaux</string>
+    <!-- Label for following the system light or dark setting. -->
+    <string name="settings.appearance.theme.follow_system">Automatic</string>
+    <!-- Label for forcing light mode. -->
+    <string name="settings.appearance.theme.light">Light</string>
+    <!-- Settings row title for selecting light or dark mode behavior. -->
+    <string name="settings.appearance.theme.title">Theme</string>
+    <!-- Dialog title for selecting theme background. -->
+    <string name="settings.appearance.theme.dialog_title">Dark theme background</string>
+    <!-- Label for selecting the automatic sleep timer end time. -->
+    <string name="settings.auto_sleep_timer.end.label" weblate-flags="max-length:16">Set end time</string>
+    <!-- Label for selecting the automatic sleep timer start time. -->
+    <string name="settings.auto_sleep_timer.start.label" weblate-flags="max-length:16">Set start time</string>
+    <!-- Settings summary for the automatic sleep timer time window. -->
+    <string name="settings.auto_sleep_timer.summary">Start a sleep timer automatically when playback begins between %1$s and %2$s</string>
+    <!-- Settings title for automatically starting a sleep timer. -->
+    <string name="settings.auto_sleep_timer.title">Automatic Sleep Timer</string>
+    <!-- Summary text for the audiobook folders settings row. -->
+    <string name="settings.library.folders.summary">Manage folders scanned for audiobooks</string>
+    <!-- Settings row for toggling grid layout in the library. -->
+    <string name="settings.library.use_grid.title">Use grid layout</string>
+    <!-- Title for the setting that rewinds automatically when playback resumes. -->
+    <string name="settings.playback.auto_rewind.title">Auto rewind</string>
+    <!-- Title for the setting that controls skip-forward and rewind duration. -->
+    <string name="settings.playback.seek_time.title">Skip amount</string>
+    <!-- Settings support row for opening the FAQ. -->
+    <string name="settings.support.faq.title">FAQ</string>
+    <!-- Settings support row for getting help. -->
+    <string name="settings.support.get_support.title">Get help</string>
+    <!-- Settings support row for helping translate the app. -->
+    <string name="settings.support.help_translating.title">Help translating Tingyu</string>
+    <!-- Settings support row for reporting a problem. -->
+    <string name="settings.support.report_issue.title">Report a problem</string>
+    <!-- Settings row description for opening the donation/support screen. -->
+    <string name="settings.support.support_voice.summary">Donations help keep Tingyu maintained</string>
+    <!-- Settings row for opening the donation/support screen. -->
+    <string name="settings.support.support_voice.title">Support development</string>
+    <!-- Settings support row for suggesting a product idea. -->
+    <string name="settings.support.suggest_idea.title">Suggest an idea</string>
+    <!-- Support screen action for donating through Ko-fi. -->
+    <string name="support.action.donate_kofi">Donate on Ko-fi</string>
+    <!-- Support screen text explaining why support is useful. -->
+    <string name="support.description.maintenance">Tingyu is a clean, focused local audiobook player.</string>
+    <!-- Support screen text under the main description. -->
+    <string name="support.description.maintenance_subtitle">Donations help fund ongoing maintenance and development.</string>
+    <!-- Support screen heading above the list of what donations enable. -->
+    <string name="support.helps.title">Support helps with</string>
+    <!-- Support screen list item: bug fixes and ongoing maintenance. -->
+    <string name="support.helps.maintenance">Bug fixes and maintenance</string>
+    <!-- Support screen list item: new features. -->
+    <string name="support.helps.features">New features</string>
+    <!-- Support screen list item: keeping Clio free, open source, and ad-free. -->
+    <string name="support.helps.open_source">Keeping Tingyu ad-free</string>
+    <!-- Title of the support screen. -->
+    <string name="support.title">Support development</string>
+    <!-- Short label for the launcher shortcut that plays the current book. -->
+    <string name="shortcut.play_current.short_label">Play current</string>
+    <!-- Content description for opening the sleep timer. -->
+    <string name="sleep_timer.action.open">Sleep-Timer</string>
+    <!-- Content description for decreasing the sleep timer duration. -->
+    <string name="sleep_timer.dialog.action.decrement">Shorter</string>
+    <!-- Content description for increasing the sleep timer duration. -->
+    <string name="sleep_timer.dialog.action.increment">Longer</string>
+    <!-- Title of the sleep timer dialog. -->
+    <string name="sleep_timer.dialog.title">Sweet dreams! 🌙</string>
+    <!-- Sleep timer option and playback status for stopping at the end of a chapter. -->
+    <string name="sleep_timer.end_of_chapter">End of Chapter</string>
+    <!-- Title and content description for equalizer controls. -->
+    <string name="playback.equalizer.title">Equalizer</string>
+    <!-- Action to reset equalizer to flat. -->
+    <string name="playback.equalizer.reset">Reset</string>
+    <!-- Equalizer preset label for flat / neutral sound. -->
+    <string name="playback.equalizer.preset.flat">Neutral</string>
+    <!-- Equalizer preset label for enhanced speech clarity. -->
+    <string name="playback.equalizer.preset.vocal_clarity">Vocal clarity</string>
+    <!-- Equalizer preset label for boosting high frequencies. -->
+    <string name="playback.equalizer.preset.treble_boost">Treble boost</string>
+    <!-- Equalizer preset label for cutting low frequency rumble. -->
+    <string name="playback.equalizer.preset.bass_cut">Bass cut</string>
+    <!-- Equalizer preset label for softening harsh sibilants. -->
+    <string name="playback.equalizer.preset.de_esser">De-Esser</string>
+    <!-- Settings row title for listening statistics. -->
+    <string name="settings.statistics.title">Listening statistics</string>
+    <!-- Settings row summary for listening statistics. -->
+    <string name="settings.statistics.summary">View your listening history, monthly breakdown, and total time</string>
+    <!-- Title of the listening statistics screen. -->
+    <string name="statistics.title">Listening statistics</string>
+    <!-- Stat card label for total listening time. -->
+    <string name="statistics.total_time">Total listening time</string>
+    <!-- Stat card label for listening time this month. -->
+    <string name="statistics.this_month">This month</string>
+    <!-- Stat card label for count of distinct audiobooks listened to. -->
+    <string name="statistics.books_listened">Audiobooks</string>
+    <!-- Section header for monthly listening history breakdown. -->
+    <string name="statistics.monthly_history">Monthly history</string>
+    <!-- Section header for per-audiobook statistics breakdown. -->
+    <string name="statistics.book_history">By audiobook</string>
+    <!-- Action button label to import statistics from Smart AudioBook Player XML file. -->
+    <string name="statistics.import_button">Import from Smart AudioBook Player</string>
+    <!-- Message shown after successfully importing statistics. -->
+    <string name="statistics.import_success">%1$d audiobooks and %2$d hours imported successfully</string>
+    <!-- Message shown when statistics import fails. -->
+    <string name="statistics.import_error">Failed to import statistics.xml</string>
+    <!-- Message shown when no statistics have been recorded yet. -->
+    <string name="statistics.empty">No listening statistics recorded yet. Start listening to build your history!</string>
+    <!-- Action to clear all recorded statistics. -->
+    <string name="statistics.clear_all">Clear statistics</string>
+    <!-- Confirmation dialog message before deleting all statistics. -->
+    <string name="statistics.clear_confirm">Are you sure you want to delete all listening statistics?</string>
+    <string name="statistics.tab_yearly_overview">Yearly overview</string>
+    <string name="statistics.tab_audiobooks">Audiobooks</string>
+    <string name="statistics.hours_format">%.1f hours</string>
+    <string name="settings.player_controls.title">Player controls</string>
+    <string name="settings.player_controls.summary">Customize visible buttons in player</string>
+    <string name="settings.player_controls.lock">Lock button</string>
+    <string name="settings.player_controls.lock_summary">Prevent accidental touches during playback</string>
+    <string name="settings.player_controls.equalizer">Equalizer &amp; sound</string>
+    <string name="settings.player_controls.equalizer_summary">Quick access to sound settings</string>
+    <string name="settings.player_controls.sleep_timer">Sleep timer</string>
+    <string name="settings.player_controls.sleep_timer_summary">Timer to pause playback automatically</string>
+    <string name="settings.player_controls.bookmark">Bookmarks</string>
+    <string name="settings.player_controls.bookmark_summary">Create and view bookmarks</string>
+    <string name="settings.player_controls.speed">Playback speed</string>
+    <string name="settings.player_controls.speed_summary">Adjust playback tempo</string>
+    <string name="settings.player_controls.queue">Queue</string>
+    <string name="settings.player_controls.queue_summary">Show queue button in player</string>
+    <string name="settings.player_controls.chapter_bar">Chapter bar</string>
+    <string name="settings.player_controls.chapter_bar_summary">Show chapter title and progress in player</string>
+    <string name="settings.player_controls.category.buttons">Visible buttons</string>
+    <string name="settings.player_controls.category.seeking">Skip duration</string>
+
+    <!-- Custom minimalist settings & appearance -->
+    <string name="settings.title">Settings</string>
+    <string name="settings.group.appearance">Appearance</string>
+    <string name="settings.group.playback">Playback</string>
+    <string name="settings.group.library">Library</string>
+    <string name="settings.group.backup">Backup</string>
+    <string name="settings.item.dark_mode">Theme mode</string>
+    <string name="settings.item.dark_schedule">Dark hours</string>
+    <string name="settings.item.day_skin">Day player</string>
+    <string name="settings.item.night_skin">Night player</string>
+    <string name="settings.item.accent_palette">Accent color</string>
+    <string name="settings.item.show_author">Show author</string>
+    <string name="settings.item.seek_amounts">Skip amounts</string>
+    <string name="settings.item.global_speed">Global speed</string>
+    <string name="settings.item.auto_rewind">Auto rewind</string>
+    <string name="settings.item.audio_tuning">Audio tuning</string>
+    <string name="settings.item.local_folders">Local folders</string>
+    <string name="settings.item.remote_library">Remote library</string>
+    <string name="settings.item.local_backup">Local backup</string>
+    <string name="settings.item.cloud_sync">Cloud sync</string>
+    <string name="settings.item.auto_backup">Auto backup</string>
+    <string name="settings.dark_mode.follow_system">Follow system</string>
+    <string name="settings.dark_mode.light">Light</string>
+    <string name="settings.dark_mode.dark">Dark</string>
+    <string name="settings.dark_mode.scheduled">Scheduled</string>
+    <string name="settings.dark_schedule.start">Dark starts</string>
+    <string name="settings.dark_schedule.end">Dark ends</string>
+    <string name="settings.day_skin.warm_paper">Warm Paper</string>
+    <string name="settings.day_skin.light_mist">Light Mist</string>
+    <string name="settings.night_skin.deep_fog_blue">Deep Fog Blue</string>
+    <string name="settings.night_skin.cover_mist">Cover Mist</string>
+    <string name="settings.night_skin.warm_charcoal">Warm Charcoal</string>
+    <string name="settings.night_skin.pine_mist_green">Pine Mist Green</string>
+    <string name="settings.accent.ink_blue">Ink Blue</string>
+    <string name="settings.accent.warm_tea">Warm Tea</string>
+    <string name="settings.accent.pine_green">Pine Green</string>
+    <string name="settings.accent.twilight_plum">Twilight Plum</string>
+    <string name="settings.accent.terracotta">Terracotta</string>
+    <string name="settings.remote_library.coming_soon">ABS · Coming soon</string>
+    <string name="settings.remote_library.message">Audiobookshelf remote library support will be added in a future update.</string>
+    <string name="settings.backup.coming_soon">Coming soon</string>
+    <string name="settings.backup.coming_soon_message">Full local snapshots and self-hosted cloud backup will be connected in the backup stage.</string>
+    <string name="settings.audio_tuning.current_book_hint">Applied to \"%1$s\" and saved as default for new books</string>
+    <string name="settings.audio_tuning.default_only_hint">Saved as default audio tuning for newly added books</string>
+    <string name="settings.seek.rewind_label">Rewind</string>
+    <string name="settings.seek.fast_forward_label">Fast forward</string>
+    <string name="settings.developer_menu_unlocked">Developer menu unlocked</string>
+    <string name="playback.speed.follow_global">Follow global speed</string>
+    <string name="playback.speed.global_format">Global %1$s</string>
+    <string name="playback.speed.custom_book">Book speed</string>
+    <string name="playback.skip_intro_outro.title">Skip intro &amp; outro</string>
+    <string name="playback.skip_intro_outro.intro">Skip intro</string>
+    <string name="playback.skip_intro_outro.outro">Skip outro</string>
+    <string name="playback.skip_intro_outro.reset">Reset to 0s</string>
+    <string name="playback.skip_intro_outro.short_chapter_hint">Short chapters are protected automatically; manual seeking skips auto-jump for the current chapter.</string>
+    <string name="playback.skip_intro_outro.summary_off">Off</string>
+    <string name="playback.skip_intro_outro.content_description">Skip intro and outro</string>
+    <string name="playback.action.quick_bookmark">Quick bookmark</string>
+    <string name="playback.action.open_chapters">Chapters</string>
+    <string name="playback.action.open_bookmarks">Bookmarks</string>
+    <string name="playback.action.open_summary">Summary</string>
+    <string name="playback.action.collapse">Collapse player</string>
+    <string name="sleep_timer.after_chapters">After %1$d chapters</string>
+    <string name="sleep_timer.short_chapters">%1$d ch</string>
+    <string name="sleep_timer.remaining_chapters">%1$d chapters left</string>
+    <string name="sleep_timer.auto_start_on_play">Start on play</string>
+    <string name="sleep_timer.shake_to_extend">Shake to extend</string>
+    <string name="sleep_timer.sheet_title">Sleep timer</string>
+    <string name="sleep_timer.status.off">Off</string>
+    <string name="sleep_timer.remaining_minutes">%1$d min left</string>
+    <string name="sleep_timer.start">Start timer</string>
+    <string name="sleep_timer.update">Update timer</string>
+    <string name="sleep_timer.stop">Stop timer</string>
+    <string name="widget.no_book_title">No audiobook playing</string>
+    <string name="widget.no_book_summary">Tap to open library</string>
+    <string name="widget.chapter_progress">Chapter %1$d / %2$d</string>
+    <string name="widget.standard.label">TingYu Player (4×2)</string>
+    <string name="widget.compact.label">TingYu Mini (4×1)</string>
+
+    <!-- Stage 3: 4-tab nav, Listening, Library, Categories & Book menu -->
+    <string name="nav.tab.listening">Listening</string>
+    <string name="nav.tab.library">Library</string>
+    <string name="nav.tab.summary">Summary</string>
+    <string name="nav.tab.settings">Settings</string>
+    <string name="listening.section.also_listening">Also listening</string>
+    <string name="listening.stage.progress_format">%1$d%% · %2$s left</string>
+    <string name="listening.stage.completed_format">Completed</string>
+    <string name="listening.empty.title">Nothing playing yet</string>
+    <string name="listening.empty.subtitle">Pick an audiobook from your library to start listening</string>
+    <string name="listening.empty.action_library">Browse library</string>
+    <string name="listening.empty.action_add_folder">Add local folder</string>
+    <string name="library.source.local">Local</string>
+    <string name="library.source.remote_reserved">Remote (ABS · Coming soon)</string>
+    <string name="library.category.all_folders">All categories</string>
+    <string name="library.category.add_custom">New category</string>
+    <string name="library.category.add_custom_hint">Enter category name</string>
+    <string name="library.category.assign_title">Assign category</string>
+    <string name="library.category.clear_custom">Use folder category</string>
+    <string name="library.status.unbegun">Unstarted</string>
+    <string name="library.status.all">All</string>
+    <string name="library.status.completed">Completed</string>
+    <string name="library.book.unstarted">Not started</string>
+    <string name="library.book.completed_short">Completed</string>
+    <string name="library.columns.switch">Switch columns</string>
+    <string name="library.empty.filtered">No audiobooks match this filter</string>
+    <string name="library.menu.mark_completed">Mark completed</string>
+    <string name="library.menu.mark_unbegun">Mark unstarted</string>
+    <string name="library.menu.assign_category">Assign category</string>
+    <string name="library.menu.reset_progress">Reset progress</string>
+    <string name="library.menu.book_info">Book info</string>
+    <string name="library.menu.edit_title">Edit title</string>
+    <string name="library.menu.change_cover">Change local cover</string>
+    <string name="library.menu.progress_reset_toast">Reset progress for \"%1$s\"</string>
+    <string name="library.menu.marked_completed_toast">Marked \"%1$s\" as completed</string>
+    <string name="library.menu.category_updated_toast">Updated category for \"%1$s\"</string>
+    <string name="library.info.title">Book info</string>
+    <string name="library.info.book_name">Title</string>
+    <string name="library.info.author">Author</string>
+    <string name="library.info.narrator">Narrator / Studio</string>
+    <string name="library.info.category">Category</string>
+    <string name="library.info.chapters">Chapters</string>
+    <string name="library.info.chapters_count">%1$d chapters</string>
+    <string name="library.info.duration">Duration</string>
+    <string name="library.info.progress">Progress</string>
+    <string name="library.info.unknown">Unknown</string>
+    <string name="library.search.placeholder">Search title, author or narrator</string>
+    <string name="mini_player.rewind">Rewind</string>
+    <string name="mini_player.play">Play</string>
+    <string name="mini_player.pause">Pause</string>
+
+    <!-- Stage 4A: Summary dashboard & local full backup -->
+    <string name="statistics.kpi.today">Today</string>
+    <string name="statistics.kpi.last_7_days">7 days</string>
+    <string name="statistics.kpi.total">Total</string>
+    <string name="statistics.unit.hour_short">h</string>
+    <string name="statistics.unit.hours">hrs</string>
+    <string name="statistics.unit.minute_short">m</string>
+    <string name="statistics.unit.minutes">min</string>
+    <string name="statistics.unit.second_short">s</string>
+    <string name="statistics.range.7d">7 days</string>
+    <string name="statistics.range.30d">30 days</string>
+    <string name="statistics.range.year">Year</string>
+    <string name="statistics.range.all">All</string>
+    <string name="statistics.range.total">Total %1$s</string>
+    <string name="statistics.daily_average">Avg %1$s/day</string>
+    <string name="statistics.drilldown.clear">All</string>
+    <string name="statistics.drilldown.hint">%1$s · Tap a bar</string>
+    <string name="statistics.hourly.title">24-hour rhythm</string>
+    <string name="statistics.hourly.empty">No hourly data yet</string>
+    <string name="statistics.books.title">Book duration</string>
+    <string name="statistics.books.count">%1$d books</string>
+    <string name="statistics.books.view_all">View all %1$d books</string>
+    <string name="statistics.books.search_hint">Search books</string>
+    <string name="statistics.books.search_empty">No books matching "%1$s"</string>
+    <string name="statistics.range.empty">No listening activity in this period</string>
+    <string name="statistics.cleared">Listening statistics cleared</string>
+
+    <string name="settings.backup.local.value">Export &amp; restore</string>
+    <string name="settings.backup.cloud.pending">Pending</string>
+    <string name="settings.backup.cloud.pending_message">Self-hosted PocketBase cloud backup is reserved and will reuse this local snapshot format once UI details are finalized.</string>
+    <string name="settings.backup.local.dialog_title">Local backup</string>
+    <string name="settings.backup.local.dialog_subtitle">Pack book progress, bookmarks, per-book speed/skip settings, categories, listening stats, and preferences into a lightweight file.</string>
+    <string name="settings.backup.action.export">Export local backup</string>
+    <string name="settings.backup.action.import">Restore from file</string>
+    <string name="settings.backup.export.success">Backup exported (%1$d books · %2$d bookmarks)</string>
+    <string name="settings.backup.export.error">Backup export failed: %1$s</string>
+    <string name="settings.backup.import.invalid">Invalid backup file. Please choose a Tingyu backup file.</string>
+    <string name="settings.backup.import.error">Restore failed: %1$s</string>
+    <string name="settings.backup.restore.title">Confirm restore</string>
+    <string name="settings.backup.restore.exported_at">Exported: %1$s</string>
+    <string name="settings.backup.restore.summary">%1$d books · %2$d bookmarks · %3$s total</string>
+    <string name="settings.backup.restore.mode_merge">Smart merge (recommended)</string>
+    <string name="settings.backup.restore.mode_merge_desc">Keep newer progress and deduplicate bookmarks &amp; listening stats without overwriting newer data</string>
+    <string name="settings.backup.restore.mode_overwrite">Full overwrite</string>
+    <string name="settings.backup.restore.mode_overwrite_desc">Clear existing bookmarks &amp; stats and overwrite matched books from the backup file</string>
+    <string name="settings.backup.restore.confirm_button">Restore now</string>
+    <string name="settings.backup.restore.success">Restored %1$d books, %2$d bookmarks, %3$d stats</string>
+    <string name="settings.backup.restore.success_with_unmatched">Restored %1$d books (%2$d not found in library), %3$d bookmarks</string>
+
+    <!-- v7 Batch 2: Global day/night surface themes, playback refactor & chapters -->
+    <string name="settings.item.light_surface">Day surface</string>
+    <string name="settings.item.dark_surface">Night surface</string>
+    <string name="settings.item.cover_mist">Cover mist</string>
+    <string name="settings.light_surface.warm_paper">Warm Paper</string>
+    <string name="settings.light_surface.porcelain_gray">Porcelain Gray</string>
+    <string name="settings.light_surface.sage_mist">Sage Mist</string>
+    <string name="settings.dark_surface.deep_fog_blue">Deep Fog Blue</string>
+    <string name="settings.dark_surface.warm_charcoal">Warm Charcoal</string>
+    <string name="settings.dark_surface.pine_mist_green">Pine Mist Green</string>
+    <string name="settings.dark_surface.soft_graphite">Soft Graphite</string>
+    <string name="playback.action.more">More</string>
+    <string name="playback.more.title">More</string>
+    <string name="playback.more.add_bookmark">Add bookmark</string>
+    <string name="playback.more.bookmarks">Bookmarks</string>
+    <string name="playback.more.bookmarks_count">%1$d</string>
+    <string name="playback.more.audio_tuning">Audio tuning</string>
+    <string name="playback.more.book_info">Book info</string>
+    <string name="playback.skip_intro_outro.sheet_title">Skip intro &amp; outro</string>
+    <string name="playback.skip_intro_outro.reset_all">Reset all</string>
+    <string name="playback.skip_intro_outro.done">Done</string>
+    <string name="playback.skip_intro_outro.tap_to_edit">Tap to enter</string>
+    <string name="playback.skip_intro_outro.input_label">Seconds (0–600)</string>
+    <string name="playback.chapters.title">Chapters</string>
+    <string name="playback.chapters.subtitle">%1$s · %2$d chapters</string>
+    <string name="playback.chapters.locate_current">Locate current</string>
+    <string name="playback.chapters.playing_badge">Now playing · %1$d / %2$d</string>
+    <string name="library.sort.sheet_title">Sort by</string>
+
+    <!-- Stage 4: Three-channel cloud sync & auto-backup -->
+    <string name="cloud_sync.title">Cloud sync</string>
+    <string name="cloud_sync.status.unconfigured">Not set up</string>
+    <string name="cloud_sync.status.webdav_ready">WebDAV · Ready</string>
+    <string name="cloud_sync.status.pb_ready">PocketBase · Signed in</string>
+    <string name="cloud_sync.status.pb_logged_out">PocketBase · Signed out</string>
+    <string name="cloud_sync.channel.webdav">WebDAV</string>
+    <string name="cloud_sync.channel.pocketbase">PocketBase</string>
+    <string name="cloud_sync.webdav.section_title">Server config (Jianguoyun / NAS / Alist, etc.)</string>
+    <string name="cloud_sync.webdav.url_label">Server URL</string>
+    <string name="cloud_sync.webdav.url_placeholder">https://dav.example.com/dav/</string>
+    <string name="cloud_sync.webdav.username_label">Username</string>
+    <string name="cloud_sync.webdav.password_label">Password or app password</string>
+    <string name="cloud_sync.webdav.folder_label">Backup folder (optional)</string>
+    <string name="cloud_sync.webdav.save_and_test">Save &amp; test</string>
+    <string name="cloud_sync.pb.section_title">Self-hosted account</string>
+    <string name="cloud_sync.pb.badge_logged_in">Signed in</string>
+    <string name="cloud_sync.pb.badge_pending_otp">OTP required</string>
+    <string name="cloud_sync.pb.badge_logged_out">Signed out</string>
+    <string name="cloud_sync.pb.url_label">Server URL</string>
+    <string name="cloud_sync.pb.url_placeholder">https://pb.example.com</string>
+    <string name="cloud_sync.pb.collection_label">Collection name</string>
+    <string name="cloud_sync.pb.email_label">Email</string>
+    <string name="cloud_sync.pb.password_label">Password</string>
+    <string name="cloud_sync.pb.login_and_test">Sign in &amp; test</string>
+    <string name="cloud_sync.pb.test_connection">Test connection</string>
+    <string name="cloud_sync.pb.logout">Sign out</string>
+    <string name="cloud_sync.pb.otp_prompt">A 6-digit code was sent to %1$s</string>
+    <string name="cloud_sync.pb.otp_placeholder">Enter 6-digit email code</string>
+    <string name="cloud_sync.pb.otp_confirm">Verify</string>
+    <string name="cloud_sync.pb.logged_out_toast">Signed out and cleared local token</string>
+    <string name="cloud_sync.action.last_sync">Last sync</string>
+    <string name="cloud_sync.action.never_synced">Not synced yet</string>
+    <string name="cloud_sync.action.sync_now">Sync now</string>
+    <string name="cloud_sync.action.upload">Upload</string>
+    <string name="cloud_sync.action.restore">Restore</string>
+    <string name="cloud_sync.history.title">Choose cloud backup</string>
+    <string name="cloud_sync.history.empty">No cloud backups found yet</string>
+    <string name="cloud_sync.history.latest_tag">Latest</string>
+    <string name="cloud_sync.history.daily_tag">Archive</string>
+    <string name="cloud_sync.history.from_device">Device: %1$s</string>
+    <string name="cloud_sync.history.confirm_button">Restore</string>
+    <string name="cloud_sync.remote_found.title">Existing cloud backup found</string>
+    <string name="cloud_sync.remote_found.desc">To avoid overwriting your cloud history from this device, consider restoring from the cloud first.</string>
+    <string name="cloud_sync.remote_found.restore">Restore now</string>
+    <string name="cloud_sync.remote_found.later">Not now</string>
+    <string name="cloud_sync.toast.sync_merged_uploaded">Merged cloud changes and uploaded latest backup</string>
+    <string name="cloud_sync.toast.sync_merged_only">Merged latest progress from cloud</string>
+    <string name="cloud_sync.toast.sync_uploaded">Uploaded latest backup to cloud</string>
+    <string name="cloud_sync.toast.sync_up_to_date">Already up to date</string>
+    <string name="cloud_sync.toast.login_success">Signed in and saved token securely</string>
+    <string name="auto_backup.sheet_title">Auto backup</string>
+    <string name="auto_backup.status.off">Off</string>
+    <string name="auto_backup.status.after_listening">After listening</string>
+    <string name="auto_backup.status.every_6h">Every 6h</string>
+    <string name="auto_backup.status.daily">Daily</string>
+    <string name="auto_backup.status.wifi_suffix">Wi-Fi</string>
+    <string name="auto_backup.unconfigured_hint">Set up WebDAV or PocketBase in Cloud sync before turning on auto backup.</string>
+    <string name="auto_backup.go_configure">Set up cloud sync</string>
+    <string name="auto_backup.toggle_title">Enable auto backup</string>
+    <string name="auto_backup.channel_subtitle">Channel: %1$s</string>
+    <string name="auto_backup.frequency_title">Schedule</string>
+    <string name="auto_backup.freq.after_listening_desc">Silently after pausing (min 15 min cooldown)</string>
+    <string name="auto_backup.freq.every_6h_desc">Silently every 6 hours while in use</string>
+    <string name="auto_backup.freq.daily_desc">Silently once per day</string>
+    <string name="auto_backup.wifi_only">Wi-Fi only</string>
+    <string name="auto_backup.last_success">Last auto backup: %1$s</string>
+    <string name="auto_backup.last_never">No auto backup yet</string>
+    <string name="auto_backup.last_status_ok">Success</string>
+    <string name="auto_backup.retry">Retry now</string>
+    <string name="auto_backup.retry_success">Auto backup finished</string>
+
+    <!-- v2.0.0: App language switcher, settings footer & remaining bilingual strings -->
+    <string name="settings.item.app_language">App language</string>
+    <string name="settings.language.follow_system">Follow system</string>
+    <string name="settings.language.zh_cn">简体中文</string>
+    <string name="settings.language.en">English</string>
+    <string name="settings.footer.github">GitHub</string>
+    <string name="settings.footer.github_not_configured">Open-source repository link coming soon</string>
+    <string name="cloud_sync.password.show">Show</string>
+    <string name="cloud_sync.password.hide">Hide</string>
+    <string name="statistics.hour_tick">%1$dh</string>
+    <string name="settings.backup.error_open_output">Unable to write to the selected file</string>
+    <string name="settings.backup.error_open_input">Unable to read the selected file</string>
+</resources>

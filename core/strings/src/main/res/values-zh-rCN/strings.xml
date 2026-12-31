@@ -1,0 +1,604 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 书籍状态与操作 -->
+    <string name="book.category.action.mark_completed">标记为已听完</string>
+    <string name="book.category.action.mark_current">标记为在听</string>
+    <string name="book.category.action.mark_not_started">标记为未听</string>
+    <string name="book.delete.bottom_sheet.title">删除有声书</string>
+    <string name="book.delete.dialog.confirm_files">同时删除本地文件</string>
+    <string name="book.delete.dialog.message">此操作将从你的设备上删除对应音频文件。</string>
+    <string name="book.delete.dialog.title">删除有声书</string>
+    <string name="selection.title">已选 %1$d 项</string>
+    <string name="selection.title_all">已全选</string>
+    <string name="selection.action.select_all">全选</string>
+    <string name="selection.action.deselect_all">取消全选</string>
+
+    <!-- 书库列数与排序 -->
+    <string name="grid.columns.title">每行列数</string>
+    <string name="grid.columns.one">每行 1 本</string>
+    <string name="grid.columns.two">每行 2 本</string>
+    <string name="grid.columns.three">每行 3 本</string>
+    <string name="book.sort.title">排序方式</string>
+    <string name="book.sort.by_last_played">最近收听</string>
+    <string name="book.sort.by_added_at">最近添加</string>
+    <string name="book.sort.by_name_asc">书名（A–Z）</string>
+    <string name="book.sort.by_name_desc">书名（Z–A）</string>
+    <string name="book.sort.by_author">作者（A–Z）</string>
+    <string name="book.sort.by_duration_asc">时长由短到长</string>
+    <string name="book.sort.by_duration_desc">时长由长到短</string>
+    <string name="book.sort.group_by_status">按收听状态分组</string>
+    <string name="book.bulk_delete.dialog.title">批量删除有声书</string>
+    <string name="book.bulk_delete.dialog.message">确定要删除选中的 %1$d 本有声书吗？这会同时删除设备上的音频文件。</string>
+
+    <!-- 编辑书名与封面 -->
+    <string name="book.edit.cover.file">从本机选择封面</string>
+    <string name="book.edit.cover.internet">从网络搜索封面</string>
+    <string name="book.edit.name.label">书名</string>
+    <string name="book.edit.title">编辑书籍</string>
+
+    <!-- 书签 -->
+    <string name="bookmark.added.snackbar">已添加书签</string>
+    <string name="bookmark.created.just_now">刚刚</string>
+    <string name="bookmark.edit.name.label">书签名称</string>
+    <string name="bookmark.edit.title">编辑书签</string>
+    <string name="bookmark.title">书签</string>
+
+    <!-- 通用动作与弹窗 -->
+    <string name="common.action.add">添加</string>
+    <string name="common.action.close">关闭</string>
+    <string name="common.action.delete">删除</string>
+    <string name="common.action.edit">编辑</string>
+    <string name="common.action.more">更多</string>
+    <string name="common.action.remove">移除</string>
+    <string name="common.dialog.cancel">取消</string>
+    <string name="common.dialog.confirm">确定</string>
+    <string name="common.dialog.ok">好的</string>
+    <string name="common.error.generic.message">加载失败，请稍后重试</string>
+    <string name="common.error.generic.retry">重试</string>
+
+    <!-- 封面 -->
+    <string name="cover.content_description.selectable">选择此封面</string>
+    <string name="cover.search.author.content_description">作者</string>
+    <string name="cover.search.query.with_author">%1$s %2$s 封面</string>
+    <string name="cover.search.query.without_author">%s 封面</string>
+    <string name="cover.search.recent.content_description">最近搜索</string>
+    <string name="cover.title">封面</string>
+
+    <!-- 时长复数 -->
+    <plurals name="duration.minutes">
+        <item quantity="other">%d 分钟</item>
+    </plurals>
+    <plurals name="duration.seconds">
+        <item quantity="other">%d 秒</item>
+    </plurals>
+
+    <!-- 目录选择与扫描 -->
+    <string name="folder.add.title.default">添加有声书目录</string>
+    <string name="folder.add.title.onboarding">添加你的第一本有声书</string>
+    <string name="folder.add.type.file">单个文件</string>
+    <string name="folder.add.type.folder">文件夹</string>
+    <string name="folder.add.type.subtitle">要添加单个音频文件，还是整个有声书文件夹？</string>
+    <string name="folder.mode.author.title">分类/作者-书籍模式：一级子文件夹为分类或作者，下一级为书籍</string>
+    <string name="folder.mode.root.title">顶层书籍模式：子文件夹即为书籍</string>
+    <string name="folder.mode.single.title">单本书模式：整个文件夹作为一本书</string>
+    <string name="folder.type.book_example.empty">听屿未检测到有声书，请确认目录下包含音频文件。</string>
+    <string name="folder.type.book_example.header">按此方式将识别出以下有声书</string>
+    <plurals name="folder.type.file_count">
+        <item quantity="other">%d 个音频文件</item>
+    </plurals>
+    <string name="folder.type.title">你的文件是如何存放的？</string>
+
+    <!-- 书库分类与搜索 -->
+    <string name="book.badge.new">新</string>
+    <string name="library.category.overview.title">概览</string>
+    <string name="library.category.all.title">全部</string>
+    <string name="library.category.completed.title">已听完</string>
+    <string name="library.category.current.title">在听</string>
+    <string name="library.category.not_started.title">未听</string>
+    <string name="library.empty.add_first_book">先添加你的有声书目录，就可以开始听书了</string>
+    <string name="library.folders.title">有声书目录</string>
+    <string name="library.folders.moved.dialog.title">目录管理已移至设置</string>
+    <string name="library.folders.moved.dialog.message">现在可以在设置页的「本地目录」中管理有声书文件夹。</string>
+    <string name="library.search.hint">搜索书名、作者或演播</string>
+    <string name="search.no_results">未找到与「%s」相关的有声书</string>
+    <string name="library.storage_permission_bug.action">前往授权</string>
+    <string name="library.storage_permission_bug.message">部分设备缺少访问外部存储所需的系统权限，授权后听屿才能正常读取你的有声书。</string>
+    <string name="library.storage_permission_bug.title">需要存储权限</string>
+
+    <!-- 媒体服务 -->
+    <string name="media_session.library.recent">最近收听</string>
+    <string name="media_session.library.root">全部有声书</string>
+
+    <!-- 首次引导 -->
+    <string name="onboarding.action.next">下一步</string>
+    <string name="onboarding.analytics_consent.action.disable">不发送数据并继续</string>
+    <string name="onboarding.analytics_consent.action.enable">允许匿名统计并继续</string>
+    <string name="onboarding.analytics_consent.action.privacy_policy">隐私政策</string>
+    <string name="onboarding.analytics_consent.description">允许收集匿名使用数据以帮助改进应用，后续可随时在设置中关闭。</string>
+    <string name="onboarding.analytics_consent.title">帮助改进听屿</string>
+    <string name="onboarding.completion.action.start_listening">开始听书</string>
+    <string name="onboarding.completion.subtitle">你的第一本有声书已准备就绪，祝你听书愉快。</string>
+    <string name="onboarding.completion.title">一切就绪</string>
+    <string name="onboarding.explanation.subtitle">你可以按文件夹批量导入书库，也可以添加单个音频文件。</string>
+    <string name="onboarding.explanation.title">你的个人有声书房</string>
+    <string name="onboarding.battery_optimization.title">后台播放权限</string>
+    <string name="onboarding.battery_optimization.subtitle">为了避免锁屏或切后台时听书被系统中断，建议允许应用在后台无限制运行。</string>
+    <string name="onboarding.battery_optimization.action.grant">允许后台播放</string>
+    <string name="onboarding.battery_optimization.status.already_unrestricted">已开启后台无限制运行</string>
+    <string name="onboarding.battery_optimization.action.skip">稍后再说</string>
+    <string name="onboarding.online_cover.title">在线封面搜索</string>
+    <string name="onboarding.online_cover.subtitle">联网搜索并补全缺失的书籍封面。</string>
+    <string name="onboarding.welcome.subtitle">简洁护眼的本地有声书播放器，几步即可完成配置。</string>
+    <string name="onboarding.welcome.title">欢迎使用听屿</string>
+
+    <!-- 播放操作与选项 -->
+    <string name="playback.action.fast_forward">快进</string>
+    <string name="playback.action.pause">暂停</string>
+    <string name="playback.action.play">播放</string>
+    <string name="playback.action.lock">锁定播放页</string>
+    <string name="playback.action.unlock">解锁播放页</string>
+    <string name="playback.action.play_pause">播放或暂停</string>
+    <string name="playback.action.rewind">快退</string>
+    <string name="playback.battery_optimization.action">去设置</string>
+    <string name="playback.battery_optimization.rationale">由于系统省电限制，后台听书可能会出现中断。</string>
+    <string name="playback.chapter.current.content_description">当前章节</string>
+    <string name="playback.chapter.next">下一集</string>
+    <string name="playback.chapter.previous">上一集</string>
+    <string name="playback.option.skip_silence">跳过静音</string>
+    <string name="playback.option.volume_boost">音量放大</string>
+    <string name="playback.time.remaining">剩余</string>
+    <string name="playback.speed.title">播放语速</string>
+
+    <!-- 旧版播放背景兼容标签 -->
+    <string name="settings.playback.background_style.title">播放背景</string>
+    <string name="settings.playback.background_style.solid">纯色</string>
+    <string name="settings.playback.background_style.blurred_cover">模糊封面</string>
+    <string name="settings.playback.background_style.dimmed_cover">暗化封面</string>
+    <string name="settings.playback.background_style.dynamic_gradient">动态渐变</string>
+    <string name="settings.playback.background_style.ambient_colors">封面弥散</string>
+    <string name="settings.playback.background_style.amoled_black">纯黑背景</string>
+    <string name="settings.playback.background_style.glassmorphism">毛玻璃</string>
+
+    <!-- 评价弹窗（保留兼容） -->
+    <string name="review.feedback.action.cancel">取消</string>
+    <string name="review.feedback.action.send">发送反馈</string>
+    <string name="review.feedback.message">欢迎告诉我们遇到的问题，帮助改进听书体验。</string>
+    <string name="review.feedback.title">很抱歉带来不便</string>
+    <string name="review.request.action.dismiss">暂不</string>
+    <string name="review.request.action.rate">去评价</string>
+    <string name="review.request.message">如果听屿用着顺手，欢迎留下你的反馈。</string>
+    <string name="review.request.title">喜欢听屿吗？</string>
+
+    <!-- 播放行为与队列 -->
+    <string name="settings.about.app_version.title">版本</string>
+    <string name="settings.action.open">设置</string>
+    <string name="settings.analytics_consent.description">允许收集匿名使用数据以改进应用</string>
+    <string name="settings.analytics_consent.title">匿名统计</string>
+    <string name="settings.playback.open_last_book_on_startup.title">启动直接继续上次收听</string>
+    <string name="settings.playback.open_last_book_on_startup.summary">打开应用后直接进入上次的播放页</string>
+    <string name="settings.online_cover.title">在线搜索封面</string>
+    <string name="settings.online_cover.summary">联网下载缺失的书籍封面</string>
+    <string name="settings.playback.back_button_behavior.title">返回键行为</string>
+    <string name="settings.playback.back_button_behavior.book_overview">返回书库</string>
+    <string name="settings.playback.back_button_behavior.minimize_app">切到后台</string>
+    <string name="settings.playback.end_of_book_behavior.title">播完本书后</string>
+    <string name="settings.playback.end_of_book_behavior.do_nothing">停止播放</string>
+    <string name="settings.playback.end_of_book_behavior.book_overview">返回书库</string>
+    <string name="settings.playback.end_of_book_behavior.continue_queue">继续播队列下一本</string>
+    <string name="settings.playback.completion_threshold.title">提前标记已听完</string>
+    <string name="settings.library.hide_active_book_in_overview.title">书库隐藏当前在听书籍</string>
+    <string name="settings.library.hide_active_book_in_overview.summary">已在顶部展示的在听书籍不再重复出现在列表中</string>
+    <string name="settings.library.remember_selected_category.title">记住上次筛选分组</string>
+    <string name="settings.library.remember_selected_category.summary">启动时自动切回上次停留的状态分组</string>
+
+    <string name="queue_title">待播队列</string>
+    <string name="queue_action_add_to_queue">加入队列</string>
+    <string name="queue_added_snackbar_one">已将 1 本有声书加入队列</string>
+    <string name="queue_added_snackbar_many">已将 %1$d 本有声书加入队列</string>
+    <string name="queue_empty">队列为空</string>
+    <string name="queue_empty_hint">在书库长按书籍即可加入待播队列</string>
+    <string name="queue_now_playing">正在收听</string>
+    <string name="queue_next">接下来播放</string>
+    <string name="queue_action_clear">清空队列</string>
+
+    <!-- 主题标签（兼容） -->
+    <string name="settings.appearance.theme.dynamic">跟随壁纸</string>
+    <string name="settings.appearance.theme.custom">自定义</string>
+    <string name="settings.appearance.theme.custom_hex_title">自定义深色背景</string>
+    <string name="settings.appearance.theme.custom_color_reset">重置颜色</string>
+    <string name="settings.appearance.theme.custom_hex_hint">色值（例如 #0E131A）</string>
+    <string name="settings.appearance.theme.dark">深色</string>
+    <string name="settings.appearance.theme.amoled">深黑</string>
+    <string name="settings.appearance.theme.catppuccin_mocha">摩卡灰</string>
+    <string name="settings.appearance.theme.dark_gray">炭灰</string>
+    <string name="settings.appearance.theme.dark_pink">梅紫</string>
+    <string name="settings.appearance.theme.dark_blue">午夜蓝</string>
+    <string name="settings.appearance.theme.dark_green">松绿</string>
+    <string name="settings.appearance.theme.dark_yellow">琥珀</string>
+    <string name="settings.appearance.theme.dark_orange">陶褐</string>
+    <string name="settings.appearance.theme.dark_red">绛红</string>
+    <string name="settings.appearance.theme.follow_system">跟随系统</string>
+    <string name="settings.appearance.theme.light">浅色</string>
+    <string name="settings.appearance.theme.title">深浅模式</string>
+    <string name="settings.appearance.theme.dialog_title">选择主题</string>
+
+    <!-- 自动定时与通用播放设置 -->
+    <string name="settings.auto_sleep_timer.end.label">结束时间</string>
+    <string name="settings.auto_sleep_timer.start.label">开始时间</string>
+    <string name="settings.auto_sleep_timer.summary">在 %1$s 至 %2$s 之间开始听书时自动开启睡眠定时</string>
+    <string name="settings.auto_sleep_timer.title">自动睡眠定时</string>
+    <string name="settings.library.folders.summary">管理本地有声书目录</string>
+    <string name="settings.library.use_grid.title">网格视图</string>
+    <string name="settings.playback.auto_rewind.title">自动回退</string>
+    <string name="settings.playback.seek_time.title">快进快退</string>
+
+    <!-- 支持与帮助（隐藏入口保留兼容） -->
+    <string name="settings.support.faq.title">常见问题</string>
+    <string name="settings.support.get_support.title">获取帮助</string>
+    <string name="settings.support.help_translating.title">参与翻译</string>
+    <string name="settings.support.report_issue.title">反馈问题</string>
+    <string name="settings.support.support_voice.summary">支持应用持续维护</string>
+    <string name="settings.support.support_voice.title">支持开发</string>
+    <string name="settings.support.suggest_idea.title">功能建议</string>
+    <string name="support.action.donate_kofi">前往支持</string>
+    <string name="support.description.maintenance">听屿是一款简洁纯净的本地有声书播放器。</string>
+    <string name="support.description.maintenance_subtitle">你的支持将用于持续维护与功能迭代。</string>
+    <string name="support.helps.title">支持将用于</string>
+    <string name="support.helps.maintenance">日常维护与修复</string>
+    <string name="support.helps.features">持续打磨新功能</string>
+    <string name="support.helps.open_source">保持纯净无广告</string>
+    <string name="support.title">支持开发</string>
+
+    <!-- 快捷方式与定时 -->
+    <string name="shortcut.play_current.short_label">继续听书</string>
+    <string name="sleep_timer.action.open">睡眠定时</string>
+    <string name="sleep_timer.dialog.action.decrement">减少</string>
+    <string name="sleep_timer.dialog.action.increment">增加</string>
+    <string name="sleep_timer.dialog.title">睡眠定时</string>
+    <string name="sleep_timer.end_of_chapter">本集结束后</string>
+
+    <!-- 均衡器 -->
+    <string name="playback.equalizer.title">均衡器</string>
+    <string name="playback.equalizer.reset">重置</string>
+    <string name="playback.equalizer.preset.flat">原声</string>
+    <string name="playback.equalizer.preset.vocal_clarity">人声清晰</string>
+    <string name="playback.equalizer.preset.treble_boost">高音增强</string>
+    <string name="playback.equalizer.preset.bass_cut">削弱低频</string>
+    <string name="playback.equalizer.preset.de_esser">柔和齿音</string>
+
+    <!-- 听书统计 -->
+    <string name="settings.statistics.title">收听统计</string>
+    <string name="settings.statistics.summary">查看每日、每月收听时长与书籍排行</string>
+    <string name="statistics.title">总结</string>
+    <string name="statistics.total_time">累计收听</string>
+    <string name="statistics.this_month">本月收听</string>
+    <string name="statistics.books_listened">听过书籍</string>
+    <string name="statistics.monthly_history">月度趋势</string>
+    <string name="statistics.book_history">书籍时长</string>
+    <string name="statistics.import_button">导入外部统计</string>
+    <string name="statistics.import_success">已导入 %1$d 本书、共 %2$d 小时记录</string>
+    <string name="statistics.import_error">导入统计文件失败</string>
+    <string name="statistics.empty">还没有收听记录，开始听书后会自动为你统计。</string>
+    <string name="statistics.clear_all">清空统计</string>
+    <string name="statistics.clear_confirm">确定要清空所有收听统计记录吗？</string>
+    <string name="statistics.tab_yearly_overview">年度概览</string>
+    <string name="statistics.tab_audiobooks">书籍排行</string>
+    <string name="statistics.hours_format">%.1f 小时</string>
+
+    <!-- 播放页按钮（兼容） -->
+    <string name="settings.player_controls.title">播放页按钮</string>
+    <string name="settings.player_controls.summary">自定义播放页显示的按钮</string>
+    <string name="settings.player_controls.lock">锁屏按钮</string>
+    <string name="settings.player_controls.lock_summary">防止播放时误触</string>
+    <string name="settings.player_controls.equalizer">均衡器与音效</string>
+    <string name="settings.player_controls.equalizer_summary">快捷调节听感</string>
+    <string name="settings.player_controls.sleep_timer">睡眠定时</string>
+    <string name="settings.player_controls.sleep_timer_summary">到点或听完章节自动暂停</string>
+    <string name="settings.player_controls.bookmark">书签</string>
+    <string name="settings.player_controls.bookmark_summary">快速记录与查看书签</string>
+    <string name="settings.player_controls.speed">播放语速</string>
+    <string name="settings.player_controls.speed_summary">调整听书倍速</string>
+    <string name="settings.player_controls.queue">待播队列</string>
+    <string name="settings.player_controls.queue_summary">显示待播队列入口</string>
+    <string name="settings.player_controls.chapter_bar">章节进度条</string>
+    <string name="settings.player_controls.chapter_bar_summary">显示章节名称与单章进度</string>
+    <string name="settings.player_controls.category.buttons">显示按钮</string>
+    <string name="settings.player_controls.category.seeking">快进快退秒数</string>
+
+    <!-- 个人定制：4 字工整设置页与日夜皮肤 -->
+    <string name="settings.title">设置</string>
+    <string name="settings.group.appearance">外观设置</string>
+    <string name="settings.group.playback">播放设置</string>
+    <string name="settings.group.library">书库管理</string>
+    <string name="settings.group.backup">数据备份</string>
+    <string name="settings.item.dark_mode">深浅模式</string>
+    <string name="settings.item.dark_schedule">暗色时段</string>
+    <string name="settings.item.day_skin">日间播放</string>
+    <string name="settings.item.night_skin">夜间播放</string>
+    <string name="settings.item.accent_palette">主题配色</string>
+    <string name="settings.item.show_author">显示作者</string>
+    <string name="settings.item.seek_amounts">快进快退</string>
+    <string name="settings.item.global_speed">全局语速</string>
+    <string name="settings.item.auto_rewind">自动回退</string>
+    <string name="settings.item.audio_tuning">音频调节</string>
+    <string name="settings.item.local_folders">本地目录</string>
+    <string name="settings.item.remote_library">远端书库</string>
+    <string name="settings.item.local_backup">本地备份</string>
+    <string name="settings.item.cloud_sync">云端同步</string>
+    <string name="settings.item.auto_backup">自动备份</string>
+    <string name="settings.dark_mode.follow_system">跟随系统</string>
+    <string name="settings.dark_mode.light">浅色</string>
+    <string name="settings.dark_mode.dark">深色</string>
+    <string name="settings.dark_mode.scheduled">定时切换</string>
+    <string name="settings.dark_schedule.start">夜间开始</string>
+    <string name="settings.dark_schedule.end">夜间结束</string>
+    <string name="settings.day_skin.warm_paper">暖纸素宣</string>
+    <string name="settings.day_skin.light_mist">浅色弥散</string>
+    <string name="settings.night_skin.deep_fog_blue">深空雾蓝</string>
+    <string name="settings.night_skin.cover_mist">封面弥散</string>
+    <string name="settings.night_skin.warm_charcoal">暖炭松烟</string>
+    <string name="settings.night_skin.pine_mist_green">苍松雾绿</string>
+    <string name="settings.accent.ink_blue">青墨蓝</string>
+    <string name="settings.accent.warm_tea">暖茶褐</string>
+    <string name="settings.accent.pine_green">松烟绿</string>
+    <string name="settings.accent.twilight_plum">暮山紫</string>
+    <string name="settings.accent.terracotta">陶土赭</string>
+    <string name="settings.remote_library.coming_soon">ABS · 预留</string>
+    <string name="settings.remote_library.message">后续版本将支持接入 Audiobookshelf 远端书库。</string>
+    <string name="settings.backup.coming_soon">即将上线</string>
+    <string name="settings.backup.coming_soon_message">全量本地快照与自建云端备份将在第 4 场接入。</string>
+    <string name="settings.audio_tuning.current_book_hint">实时作用于当前书籍「%1$s」，并记住为后续新书默认</string>
+    <string name="settings.audio_tuning.default_only_hint">当前暂无在听书籍，已保存为后续新书默认音效</string>
+    <string name="settings.seek.rewind_label">快退</string>
+    <string name="settings.seek.fast_forward_label">快进</string>
+    <string name="settings.developer_menu_unlocked">已解锁开发者选项</string>
+
+    <!-- 单书倍速、跳过片头片尾与播放页收口 -->
+    <string name="playback.speed.follow_global">跟随全局语速</string>
+    <string name="playback.speed.global_format">全局 %1$s</string>
+    <string name="playback.speed.custom_book">本书独立语速</string>
+    <string name="playback.skip_intro_outro.title">跳过片头与片尾</string>
+    <string name="playback.skip_intro_outro.intro">每集跳过片头</string>
+    <string name="playback.skip_intro_outro.outro">每集跳过片尾</string>
+    <string name="playback.skip_intro_outro.reset">重置为 0 秒</string>
+    <string name="playback.skip_intro_outro.short_chapter_hint">短单集（总长不足片头 + 片尾 + 5 秒）自动保护不跳过；手动拖动进度条后，本集不再重复跳过。</string>
+    <string name="playback.skip_intro_outro.summary_off">未开启</string>
+    <string name="playback.skip_intro_outro.content_description">跳过片头与片尾</string>
+    <string name="playback.action.quick_bookmark">快速添加书签</string>
+    <string name="playback.action.open_chapters">章节目录</string>
+    <string name="playback.action.open_bookmarks">书签列表</string>
+    <string name="playback.action.open_summary">收听总结</string>
+    <string name="playback.action.collapse">收起播放页</string>
+
+    <!-- 睡眠定时与桌面小组件收口（保留既有措辞） -->
+    <string name="sleep_timer.after_chapters">听完 %1$d 集</string>
+    <string name="sleep_timer.short_chapters">%1$d集</string>
+    <string name="sleep_timer.remaining_chapters">剩余 %1$d 集</string>
+    <string name="sleep_timer.auto_start_on_play">播放时开启</string>
+    <string name="sleep_timer.shake_to_extend">摇一摇延长</string>
+    <string name="sleep_timer.sheet_title">定时关闭</string>
+    <string name="sleep_timer.status.off">未开启</string>
+    <string name="sleep_timer.remaining_minutes">剩余 %1$d 分钟</string>
+    <string name="sleep_timer.start">开始定时</string>
+    <string name="sleep_timer.update">更新定时</string>
+    <string name="sleep_timer.stop">停止定时</string>
+    <string name="widget.no_book_title">暂无正在播放的书籍</string>
+    <string name="widget.no_book_summary">点击打开有声书库</string>
+    <string name="widget.chapter_progress">第 %1$d / %2$d 集</string>
+    <string name="widget.standard.label">听屿 播放卡片 (4×2)</string>
+    <string name="widget.compact.label">听屿 迷你播放条 (4×1)</string>
+
+    <!-- 第 3 场：4 栏底栏、「在听」、「书库」、分类与长按菜单 -->
+    <string name="nav.tab.listening">在听</string>
+    <string name="nav.tab.library">书库</string>
+    <string name="nav.tab.summary">总结</string>
+    <string name="nav.tab.settings">设置</string>
+    <string name="listening.section.also_listening">也在听</string>
+    <string name="listening.stage.progress_format">%1$d%% · 剩 %2$s</string>
+    <string name="listening.stage.completed_format">已听完</string>
+    <string name="listening.empty.title">还没有正在听的书</string>
+    <string name="listening.empty.subtitle">去书库挑一本开始收听吧</string>
+    <string name="listening.empty.action_library">前往书库</string>
+    <string name="listening.empty.action_add_folder">添加本地目录</string>
+    <string name="library.source.local">本地</string>
+    <string name="library.source.remote_reserved">远端书库（ABS · 预留）</string>
+    <string name="library.category.all_folders">全部分类</string>
+    <string name="library.category.add_custom">新建分类</string>
+    <string name="library.category.add_custom_hint">输入分类名称，例如「睡前常听」</string>
+    <string name="library.category.assign_title">归入分类</string>
+    <string name="library.category.clear_custom">恢复默认目录分类</string>
+    <string name="library.status.unbegun">未听</string>
+    <string name="library.status.all">全部</string>
+    <string name="library.status.completed">已听完</string>
+    <string name="library.book.unstarted">未开始</string>
+    <string name="library.book.completed_short">已听完</string>
+    <string name="library.columns.switch">切换列数</string>
+    <string name="library.empty.filtered">当前筛选下暂无书籍</string>
+    <string name="library.menu.mark_completed">标为已听完</string>
+    <string name="library.menu.mark_unbegun">标为未听</string>
+    <string name="library.menu.assign_category">归入分类</string>
+    <string name="library.menu.reset_progress">重置进度</string>
+    <string name="library.menu.book_info">书籍信息</string>
+    <string name="library.menu.edit_title">修改书名</string>
+    <string name="library.menu.change_cover">更换本地封面</string>
+    <string name="library.menu.progress_reset_toast">已将「%1$s」进度重置到开头</string>
+    <string name="library.menu.marked_completed_toast">已将「%1$s」标为已听完</string>
+    <string name="library.menu.category_updated_toast">已更新「%1$s」的分类</string>
+    <string name="library.info.title">书籍信息</string>
+    <string name="library.info.book_name">书名</string>
+    <string name="library.info.author">作者</string>
+    <string name="library.info.narrator">演播 / 出品方</string>
+    <string name="library.info.category">所属分类</string>
+    <string name="library.info.chapters">集数</string>
+    <string name="library.info.chapters_count">%1$d 集</string>
+    <string name="library.info.duration">总时长</string>
+    <string name="library.info.progress">已听进度</string>
+    <string name="library.info.unknown">未标注</string>
+    <string name="library.search.placeholder">搜索书名、作者或演播</string>
+    <string name="mini_player.rewind">快退</string>
+    <string name="mini_player.play">播放</string>
+    <string name="mini_player.pause">暂停</string>
+
+    <!-- 第 4 场（上）：总结页与本地全量备份 -->
+    <string name="statistics.kpi.today">今天</string>
+    <string name="statistics.kpi.last_7_days">近 7 天</string>
+    <string name="statistics.kpi.total">累计</string>
+    <string name="statistics.unit.hour_short">时</string>
+    <string name="statistics.unit.hours">小时</string>
+    <string name="statistics.unit.minute_short">分</string>
+    <string name="statistics.unit.minutes">分钟</string>
+    <string name="statistics.unit.second_short">秒</string>
+    <string name="statistics.range.7d">近 7 天</string>
+    <string name="statistics.range.30d">近 30 天</string>
+    <string name="statistics.range.year">年度</string>
+    <string name="statistics.range.all">全部</string>
+    <string name="statistics.range.total">共 %1$s</string>
+    <string name="statistics.daily_average">日均 %1$s</string>
+    <string name="statistics.drilldown.clear">返回全部</string>
+    <string name="statistics.drilldown.hint">%1$s · 点柱子看明细</string>
+    <string name="statistics.hourly.title">24 小时时段</string>
+    <string name="statistics.hourly.empty">暂无时段记录</string>
+    <string name="statistics.books.title">书籍时长</string>
+    <string name="statistics.books.count">共 %1$d 本</string>
+    <string name="statistics.books.view_all">查看全部 %1$d 本</string>
+    <string name="statistics.books.search_hint">搜索书名</string>
+    <string name="statistics.books.search_empty">未找到「%1$s」相关记录</string>
+    <string name="statistics.range.empty">该时间段暂无收听记录</string>
+    <string name="statistics.cleared">已清空收听统计</string>
+
+    <string name="settings.backup.local.value">导出恢复</string>
+    <string name="settings.backup.cloud.pending">待接入</string>
+    <string name="settings.backup.cloud.pending_message">已预留自建 PocketBase 云端通道，待所有页面与手感细节定型后统一接入，届时将直接复用当前的本地备份数据格式。</string>
+    <string name="settings.backup.local.dialog_title">本地备份</string>
+    <string name="settings.backup.local.dialog_subtitle">将单书进度、书签、独立倍速与跳头尾、分类、收听统计及设置打包为轻量文件；换机或挪动目录也能按书名与章节自动匹配。</string>
+    <string name="settings.backup.action.export">导出本地备份</string>
+    <string name="settings.backup.action.import">从本地文件恢复</string>
+    <string name="settings.backup.export.success">备份已导出：%1$d 本书 · %2$d 条书签</string>
+    <string name="settings.backup.export.error">导出备份失败：%1$s</string>
+    <string name="settings.backup.import.invalid">无法识别该文件，请确认选择的是听屿备份文件</string>
+    <string name="settings.backup.import.error">恢复备份失败：%1$s</string>
+    <string name="settings.backup.restore.title">确认恢复备份</string>
+    <string name="settings.backup.restore.exported_at">备份时间：%1$s</string>
+    <string name="settings.backup.restore.summary">包含 %1$d 本书进度 · %2$d 条书签 · 累计 %3$s</string>
+    <string name="settings.backup.restore.mode_merge">智能合并（推荐）</string>
+    <string name="settings.backup.restore.mode_merge_desc">保留较新进度，书签和收听统计自动去重合并，不误删手机新记录</string>
+    <string name="settings.backup.restore.mode_overwrite">完全覆盖</string>
+    <string name="settings.backup.restore.mode_overwrite_desc">清空现有书签与统计，并按备份文件完整覆写已匹配书籍</string>
+    <string name="settings.backup.restore.confirm_button">开始恢复</string>
+    <string name="settings.backup.restore.success">恢复完成：匹配 %1$d 本书、%2$d 条书签、%3$d 条统计</string>
+    <string name="settings.backup.restore.success_with_unmatched">恢复完成：匹配 %1$d 本书（另有 %2$d 本未在当前书库中）、%3$d 条书签</string>
+
+    <!-- v7 精修第 2 批：全局日夜底色、播放页重构与新版目录 -->
+    <string name="settings.item.light_surface">日间底色</string>
+    <string name="settings.item.dark_surface">夜间底色</string>
+    <string name="settings.item.cover_mist">封面弥散</string>
+    <string name="settings.light_surface.warm_paper">暖纸素宣</string>
+    <string name="settings.light_surface.porcelain_gray">素瓷微灰</string>
+    <string name="settings.light_surface.sage_mist">青岚浅绿</string>
+    <string name="settings.dark_surface.deep_fog_blue">深空雾蓝</string>
+    <string name="settings.dark_surface.warm_charcoal">暖炭松烟</string>
+    <string name="settings.dark_surface.pine_mist_green">苍松雾绿</string>
+    <string name="settings.dark_surface.soft_graphite">微光石墨</string>
+    <string name="playback.action.more">更多</string>
+    <string name="playback.more.title">更多</string>
+    <string name="playback.more.add_bookmark">记书签</string>
+    <string name="playback.more.bookmarks">书签列表</string>
+    <string name="playback.more.bookmarks_count">%1$d 条</string>
+    <string name="playback.more.audio_tuning">音频调节</string>
+    <string name="playback.more.book_info">书籍信息</string>
+    <string name="playback.skip_intro_outro.sheet_title">跳过片头尾</string>
+    <string name="playback.skip_intro_outro.reset_all">全部归零</string>
+    <string name="playback.skip_intro_outro.done">完成</string>
+    <string name="playback.skip_intro_outro.tap_to_edit">点按输入</string>
+    <string name="playback.skip_intro_outro.input_label">秒数（0–600 秒）</string>
+    <string name="playback.chapters.title">目录</string>
+    <string name="playback.chapters.subtitle">%1$s · 共 %2$d 集</string>
+    <string name="playback.chapters.locate_current">定位当前</string>
+    <string name="playback.chapters.playing_badge">正在听 · 第 %1$d / %2$d 集</string>
+    <string name="library.sort.sheet_title">排序方式</string>
+
+    <!-- 第 4 场收官：三通道云端同步与自动备份 -->
+    <string name="cloud_sync.title">云端同步</string>
+    <string name="cloud_sync.status.unconfigured">未配置</string>
+    <string name="cloud_sync.status.webdav_ready">WebDAV · 已配置</string>
+    <string name="cloud_sync.status.pb_ready">PocketBase · 已登录</string>
+    <string name="cloud_sync.status.pb_logged_out">PocketBase · 未登录</string>
+    <string name="cloud_sync.channel.webdav">WebDAV</string>
+    <string name="cloud_sync.channel.pocketbase">PocketBase</string>
+    <string name="cloud_sync.webdav.section_title">服务器配置（支持坚果云 / NAS / Alist 等）</string>
+    <string name="cloud_sync.webdav.url_label">服务器地址</string>
+    <string name="cloud_sync.webdav.url_placeholder">https://dav.example.com/dav/</string>
+    <string name="cloud_sync.webdav.username_label">账号</string>
+    <string name="cloud_sync.webdav.password_label">密码或应用专用密码</string>
+    <string name="cloud_sync.webdav.folder_label">备份目录（选填）</string>
+    <string name="cloud_sync.webdav.save_and_test">保存并测试</string>
+    <string name="cloud_sync.pb.section_title">自建服务账号</string>
+    <string name="cloud_sync.pb.badge_logged_in">已登录</string>
+    <string name="cloud_sync.pb.badge_pending_otp">待验证</string>
+    <string name="cloud_sync.pb.badge_logged_out">未登录</string>
+    <string name="cloud_sync.pb.url_label">服务地址</string>
+    <string name="cloud_sync.pb.url_placeholder">https://pb.example.com</string>
+    <string name="cloud_sync.pb.collection_label">数据表名</string>
+    <string name="cloud_sync.pb.email_label">登录邮箱</string>
+    <string name="cloud_sync.pb.password_label">登录密码</string>
+    <string name="cloud_sync.pb.login_and_test">登录并测试</string>
+    <string name="cloud_sync.pb.test_connection">测试连接</string>
+    <string name="cloud_sync.pb.logout">退出</string>
+    <string name="cloud_sync.pb.otp_prompt">已向 %1$s 发送 6 位验证码</string>
+    <string name="cloud_sync.pb.otp_placeholder">输入 6 位邮箱验证码</string>
+    <string name="cloud_sync.pb.otp_confirm">确认</string>
+    <string name="cloud_sync.pb.logged_out_toast">已退出登录并清除本机凭证</string>
+    <string name="cloud_sync.action.last_sync">上次同步</string>
+    <string name="cloud_sync.action.never_synced">尚未同步</string>
+    <string name="cloud_sync.action.sync_now">立即同步</string>
+    <string name="cloud_sync.action.upload">上传备份</string>
+    <string name="cloud_sync.action.restore">云端恢复</string>
+    <string name="cloud_sync.history.title">选择云端备份</string>
+    <string name="cloud_sync.history.empty">云端暂时还没有备份记录</string>
+    <string name="cloud_sync.history.latest_tag">最新</string>
+    <string name="cloud_sync.history.daily_tag">历史档</string>
+    <string name="cloud_sync.history.from_device">来自：%1$s</string>
+    <string name="cloud_sync.history.confirm_button">确认恢复</string>
+    <string name="cloud_sync.remote_found.title">检测到云端已有备份</string>
+    <string name="cloud_sync.remote_found.desc">为避免本机数据意外覆盖云端记录，建议先将云端进度合并恢复到本机。</string>
+    <string name="cloud_sync.remote_found.restore">恢复到本机</string>
+    <string name="cloud_sync.remote_found.later">稍后再说</string>
+    <string name="cloud_sync.toast.sync_merged_uploaded">已完成智能合并并上传最新备份</string>
+    <string name="cloud_sync.toast.sync_merged_only">已从云端智能合并最新进度</string>
+    <string name="cloud_sync.toast.sync_uploaded">已上传最新备份到云端</string>
+    <string name="cloud_sync.toast.sync_up_to_date">云端与本机已是最新，无需重复上传</string>
+    <string name="cloud_sync.toast.login_success">登录成功，凭证已安全保存</string>
+    <string name="auto_backup.sheet_title">自动备份</string>
+    <string name="auto_backup.status.off">已关闭</string>
+    <string name="auto_backup.status.after_listening">每次听完</string>
+    <string name="auto_backup.status.every_6h">每 6 小时</string>
+    <string name="auto_backup.status.daily">每天一次</string>
+    <string name="auto_backup.status.wifi_suffix">Wi-Fi</string>
+    <string name="auto_backup.unconfigured_hint">请先完成云端同步配置，再开启自动备份。</string>
+    <string name="auto_backup.go_configure">去配置云端同步</string>
+    <string name="auto_backup.toggle_title">开启自动备份</string>
+    <string name="auto_backup.channel_subtitle">当前通道：%1$s</string>
+    <string name="auto_backup.frequency_title">触发时机</string>
+    <string name="auto_backup.freq.after_listening_desc">暂停后静默备份，间隔至少 15 分钟</string>
+    <string name="auto_backup.freq.every_6h_desc">使用期间超过 6 小时自动补传</string>
+    <string name="auto_backup.freq.daily_desc">每天首次听完后静默备份一次</string>
+    <string name="auto_backup.wifi_only">仅在 Wi-Fi 下备份</string>
+    <string name="auto_backup.last_success">上次自动备份：%1$s</string>
+    <string name="auto_backup.last_never">尚未执行过自动备份</string>
+    <string name="auto_backup.last_status_ok">成功</string>
+    <string name="auto_backup.retry">立即重试</string>
+    <string name="auto_backup.retry_success">自动备份已完成</string>
+
+    <!-- v2.0.0: 应用语言切换、设置底标与双语收口 -->
+    <string name="settings.item.app_language">应用语言</string>
+    <string name="settings.language.follow_system">跟随系统</string>
+    <string name="settings.language.zh_cn">简体中文</string>
+    <string name="settings.language.en">English</string>
+    <string name="settings.footer.github">GitHub</string>
+    <string name="settings.footer.github_not_configured">开源仓库地址即将上线</string>
+    <string name="cloud_sync.password.show">显示</string>
+    <string name="cloud_sync.password.hide">隐藏</string>
+    <string name="statistics.hour_tick">%1$d时</string>
+    <string name="settings.backup.error_open_output">无法写入所选文件</string>
+    <string name="settings.backup.error_open_input">无法读取所选文件</string>
+</resources>
