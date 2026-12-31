@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="app/src/main/res/mipmap-xxxhdpi/ic_launcher.png" width="92" alt="听屿 TingYu 图标" />
+
 # 听屿 · TingYu
 
 **极简护眼的本地有声书播放器（Android）**

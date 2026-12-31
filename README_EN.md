@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="app/src/main/res/mipmap-xxxhdpi/ic_launcher.png" width="92" alt="TingYu Icon" />
+
 # TingYu · 听屿
 
 **A calm, eye-friendly local audiobook player for Android**
